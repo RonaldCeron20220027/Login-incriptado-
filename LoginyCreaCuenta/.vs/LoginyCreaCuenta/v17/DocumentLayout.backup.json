@@ -1,0 +1,163 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Estudiante\\source\\repos\\LoginyCreaCuenta\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3AD58CD5-37F3-4E2E-9BEC-F1279BBB1A88}|vistas\\vistas.csproj|c:\\users\\estudiante\\source\\repos\\loginycreacuenta\\vistas\\formulario\\frmregstrarusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AD58CD5-37F3-4E2E-9BEC-F1279BBB1A88}|vistas\\vistas.csproj|solutionrelative:vistas\\formulario\\frmregstrarusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AD58CD5-37F3-4E2E-9BEC-F1279BBB1A88}|vistas\\vistas.csproj|C:\\Users\\Estudiante\\source\\repos\\LoginyCreaCuenta\\vistas\\formulario\\frmregstrarusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3AD58CD5-37F3-4E2E-9BEC-F1279BBB1A88}|vistas\\vistas.csproj|solutionrelative:vistas\\formulario\\frmregstrarusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{810C07CE-6C0D-4458-81A9-0B48EE0D7178}|Modelo\\Modelo.csproj|C:\\Users\\Estudiante\\source\\repos\\LoginyCreaCuenta\\modelo\\entidades\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{810C07CE-6C0D-4458-81A9-0B48EE0D7178}|Modelo\\Modelo.csproj|solutionrelative:modelo\\entidades\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AD58CD5-37F3-4E2E-9BEC-F1279BBB1A88}|vistas\\vistas.csproj|C:\\Users\\Estudiante\\source\\repos\\LoginyCreaCuenta\\vistas\\formulario\\frmprincipalregistro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3AD58CD5-37F3-4E2E-9BEC-F1279BBB1A88}|vistas\\vistas.csproj|solutionrelative:vistas\\formulario\\frmprincipalregistro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AD58CD5-37F3-4E2E-9BEC-F1279BBB1A88}|vistas\\vistas.csproj|C:\\Users\\Estudiante\\source\\repos\\LoginyCreaCuenta\\vistas\\formulario\\frnlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3AD58CD5-37F3-4E2E-9BEC-F1279BBB1A88}|vistas\\vistas.csproj|solutionrelative:vistas\\formulario\\frnlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{810C07CE-6C0D-4458-81A9-0B48EE0D7178}|Modelo\\Modelo.csproj|C:\\Users\\Estudiante\\source\\repos\\LoginyCreaCuenta\\modelo\\conexion\\conexiondb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{810C07CE-6C0D-4458-81A9-0B48EE0D7178}|Modelo\\Modelo.csproj|solutionrelative:modelo\\conexion\\conexiondb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AD58CD5-37F3-4E2E-9BEC-F1279BBB1A88}|vistas\\vistas.csproj|C:\\Users\\Estudiante\\source\\repos\\LoginyCreaCuenta\\vistas\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AD58CD5-37F3-4E2E-9BEC-F1279BBB1A88}|vistas\\vistas.csproj|solutionrelative:vistas\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AD58CD5-37F3-4E2E-9BEC-F1279BBB1A88}|vistas\\vistas.csproj|C:\\Users\\Estudiante\\source\\repos\\LoginyCreaCuenta\\vistas\\formulario\\frmprincipalregistro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AD58CD5-37F3-4E2E-9BEC-F1279BBB1A88}|vistas\\vistas.csproj|solutionrelative:vistas\\formulario\\frmprincipalregistro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AD58CD5-37F3-4E2E-9BEC-F1279BBB1A88}|vistas\\vistas.csproj|C:\\Users\\Estudiante\\source\\repos\\LoginyCreaCuenta\\vistas\\formulario\\frmregstrarusuario.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AD58CD5-37F3-4E2E-9BEC-F1279BBB1A88}|vistas\\vistas.csproj|solutionrelative:vistas\\formulario\\frmregstrarusuario.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\Estudiante\\source\\repos\\LoginyCreaCuenta\\Modelo\\Entidades\\Usuario.cs",
+              "RelativeDocumentMoniker": "Modelo\\Entidades\\Usuario.cs",
+              "ToolTip": "C:\\Users\\Estudiante\\source\\repos\\LoginyCreaCuenta\\Modelo\\Entidades\\Usuario.cs",
+              "RelativeToolTip": "Modelo\\Entidades\\Usuario.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAowEsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T14:10:37.509Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmRegstrarUsuario.cs",
+              "DocumentMoniker": "C:\\Users\\Estudiante\\source\\repos\\LoginyCreaCuenta\\vistas\\Formulario\\frmRegstrarUsuario.cs",
+              "RelativeDocumentMoniker": "vistas\\Formulario\\frmRegstrarUsuario.cs",
+              "ToolTip": "C:\\Users\\Estudiante\\source\\repos\\LoginyCreaCuenta\\vistas\\Formulario\\frmRegstrarUsuario.cs",
+              "RelativeToolTip": "vistas\\Formulario\\frmRegstrarUsuario.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwCEAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T16:30:00.174Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmPrincipalRegistro.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Estudiante\\source\\repos\\LoginyCreaCuenta\\vistas\\Formulario\\frmPrincipalRegistro.cs",
+              "RelativeDocumentMoniker": "vistas\\Formulario\\frmPrincipalRegistro.cs",
+              "ToolTip": "C:\\Users\\Estudiante\\source\\repos\\LoginyCreaCuenta\\vistas\\Formulario\\frmPrincipalRegistro.cs [Dise\u00F1o]",
+              "RelativeToolTip": "vistas\\Formulario\\frmPrincipalRegistro.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T15:50:33.33Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmRegstrarUsuario.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Estudiante\\source\\repos\\LoginyCreaCuenta\\vistas\\Formulario\\frmRegstrarUsuario.cs",
+              "RelativeDocumentMoniker": "vistas\\Formulario\\frmRegstrarUsuario.cs",
+              "ToolTip": "C:\\Users\\Estudiante\\source\\repos\\LoginyCreaCuenta\\vistas\\Formulario\\frmRegstrarUsuario.cs [Dise\u00F1o]",
+              "RelativeToolTip": "vistas\\Formulario\\frmRegstrarUsuario.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T15:41:02.046Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ConexionDB.cs",
+              "DocumentMoniker": "C:\\Users\\Estudiante\\source\\repos\\LoginyCreaCuenta\\Modelo\\Conexion\\ConexionDB.cs",
+              "RelativeDocumentMoniker": "Modelo\\Conexion\\ConexionDB.cs",
+              "ToolTip": "C:\\Users\\Estudiante\\source\\repos\\LoginyCreaCuenta\\Modelo\\Conexion\\ConexionDB.cs",
+              "RelativeToolTip": "Modelo\\Conexion\\ConexionDB.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAqwCIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T14:10:06.386Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "frnLogin.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Estudiante\\source\\repos\\LoginyCreaCuenta\\vistas\\Formulario\\frnLogin.cs",
+              "RelativeDocumentMoniker": "vistas\\Formulario\\frnLogin.cs",
+              "ToolTip": "C:\\Users\\Estudiante\\source\\repos\\LoginyCreaCuenta\\vistas\\Formulario\\frnLogin.cs [Dise\u00F1o]",
+              "RelativeToolTip": "vistas\\Formulario\\frnLogin.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T15:31:02.883Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "frmPrincipalRegistro.cs",
+              "DocumentMoniker": "C:\\Users\\Estudiante\\source\\repos\\LoginyCreaCuenta\\vistas\\Formulario\\frmPrincipalRegistro.cs",
+              "RelativeDocumentMoniker": "vistas\\Formulario\\frmPrincipalRegistro.cs",
+              "ToolTip": "C:\\Users\\Estudiante\\source\\repos\\LoginyCreaCuenta\\vistas\\Formulario\\frmPrincipalRegistro.cs",
+              "RelativeToolTip": "vistas\\Formulario\\frmPrincipalRegistro.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAgwCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T16:23:31.959Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Estudiante\\source\\repos\\LoginyCreaCuenta\\vistas\\Program.cs",
+              "RelativeDocumentMoniker": "vistas\\Program.cs",
+              "ToolTip": "C:\\Users\\Estudiante\\source\\repos\\LoginyCreaCuenta\\vistas\\Program.cs",
+              "RelativeToolTip": "vistas\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T16:46:17.034Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "frmRegstrarUsuario.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Estudiante\\source\\repos\\LoginyCreaCuenta\\vistas\\Formulario\\frmRegstrarUsuario.Designer.cs",
+              "RelativeDocumentMoniker": "vistas\\Formulario\\frmRegstrarUsuario.Designer.cs",
+              "ToolTip": "C:\\Users\\Estudiante\\source\\repos\\LoginyCreaCuenta\\vistas\\Formulario\\frmRegstrarUsuario.Designer.cs",
+              "RelativeToolTip": "vistas\\Formulario\\frmRegstrarUsuario.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T15:47:11.568Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
